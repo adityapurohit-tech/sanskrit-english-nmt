@@ -1,0 +1,9 @@
+{
+  "dev_bleu": 0.04481055262122334,
+  "dev_bertscore_f1": 0.21361757814884186,
+  "test_bleu": 0.04185732559410474,
+  "test_bertscore_f1": null,
+  "total_inference_time_sec": 70.02714824676514,
+  "avg_inference_time_per_sentence_sec": 0.07002714824676513,
+  "total_trainable_parameters": 26019491
+}
